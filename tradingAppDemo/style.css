@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+html {
+    background-color: #4b3621;
+    font-size: 15px;
+}
+body {
+    background-color:   #4b3621;
+    display: grid;
+    justify-content: center;
+}
+canvas {
+    background-color: #ffffff00;
+    touch-action: none;
+}
+#marketData {
+    background-color: #C19A6B;
+    width: 96vw;
+    height: 60vh;
+    border-radius: 6px;
+    padding-top: 5px;
+    transition: 0.4s linear;
+    display: grid;
+    padding: 3px;
+    justify-content: center;
+    box-shadow: 0px 0px 10px rgb(1, 18, 6);
+}
+#graphHolder {
+    background-color: rgba(255, 228, 196, 0.248);
+    width: 95vw;
+    height: 38.85vh;
+    border-top-right-radius: 3px;
+    border-top-left-radius: 3px;
+    display: flex;
+    /*transform: rotateZ(180deg);
+    transform: rotateX(180deg);*/
+}
+#canvas {
+    width: 85vw;
+}
+#canvasP {
+    width: 10vw;
+    background-color: #D9C9A9;
+    border-top-right-radius: 3.2px;
+}
+#orderBook {
+    padding: 0px;
+    width: 95vw;
+    height: 20vh;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+    background-color: #385D35;
+    backdrop-filter: blur(30px);
+    box-shadow: 0px 2px 10px #36454F;
+    font-family: monospace;
+}
+#orderBookHead {
+    background: #75A97000;
+    width: 97.2vw;
+    height: 13px;
+    padding: 4px;
+    display: flex;
+    justify-self: center;
+}
+#priceHead {
+    color: #E8E8E8A8;
+    flex: 1;
+    background: #115387ED;
+    -webkit-text-stroke-width: 0.1px;
+    -webkit-text-stroke-color: E8E8E8A8;
+}
+#askHead {
+   color: #D8CAB8;
+   background: #800020BA;
+   flex: 4;
+}
+#bidHead {
+  color: ivory;
+  background: #6DBA73CF;
+  flex: 4;
+}
+.orderBookHeaders {
+    font-size: 8px;
+    font-weight: bold;
+    font-family: monospace;
+    height: 13px;
+    margin-top: -4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.bidVSask {
+    color: #B8D2B5;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    font-size: 0.5vh;
+    font-weight: bold;
+}
+#uiHolder {
+    margin-top: 2vh;
+    width: 96vw;
+    height: 35vh;
+    backdrop-filter: blur(15px);
+    background-color: #fffff06d;
+    border-radius: 6px;
+}
