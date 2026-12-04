@@ -58,7 +58,7 @@ canvas {
 #orderBookHead {
     background: #75A97000;
     width: 97.2vw;
-    height: 13px;
+    height: 7.5vh;
     padding: 4px;
     display: flex;
     justify-self: center;
@@ -81,10 +81,10 @@ canvas {
   flex: 4;
 }
 .orderBookHeaders {
-    font-size: 8px;
+    font-size: 1vh;
     font-weight: bold;
     font-family: monospace;
-    height: 13px;
+    height: 1.5vh;
     margin-top: -4px;
     display: flex;
     justify-content: center;
@@ -96,8 +96,16 @@ canvas {
     display: flex;
     justify-content: center;
     align-content: center;
-    font-size: 0.5vh;
+    font-size: 1vh;
     font-weight: bold;
+}
+#canvasO {
+    width: 95vw;
+    height: 18.5vh;
+    background: #00000036;
+    margin-top: -5.75vh;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
 }
 #uiHolder {
     margin-top: 2vh;
